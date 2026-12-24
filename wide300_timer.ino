@@ -1,3 +1,10 @@
+// Instax Wide 300 remote countdown shutter
+// Copyright (C) 2026 hy200104
+// SPDX-License-Identifier: GPL-3.0-only
+// This program is free software: you can redistribute it and/or modify it
+// under the terms of the GNU General Public License as published by the
+// Free Software Foundation, version 3.
+
 #include <Servo.h>
 
 // ===== 引脚 =====
